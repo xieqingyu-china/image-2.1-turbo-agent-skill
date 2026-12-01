@@ -8,6 +8,7 @@ const requiredFiles = [
   'LICENSE',
   'NOTICE.md',
   'assets/xieqingyu-program-studio-latest.svg',
+  'assets/qwen-image-2-1-xieqingyu-studio-collaboration.png',
   'assets/qwen-image-logo.png',
   'assets/official-example-04.png',
   'assets/official-example-15.png',

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/xieqingyu-program-studio-latest.svg" width="180" alt="谢清宇工作室最新版标志">
+  <img src="./assets/qwen-image-2-1-xieqingyu-studio-collaboration.png" width="100%" alt="谢清宇工作室与千问图像 2.1 合作横幅">
 </p>
 
 <p align="center">
@@ -11,11 +11,7 @@
   <a href="./NOTICE.md"><img src="https://img.shields.io/badge/模型材料-千问研究许可-0E1116?style=for-the-badge" alt="模型材料采用千问研究许可"></a>
 </p>
 
-<p align="center">
-  <img src="./assets/qwen-image-logo.png" width="240" alt="千问图像标志">
-  <br>
-  <sub>本项目为独立本地集成，不是千问官方推理仓库，也不分发模型权重。</sub>
-</p>
+<p align="center"><sub>本项目为独立本地集成，不是千问官方推理仓库，也不分发模型权重。</sub></p>
 
 # 千问图像 2.1 Turbo 本地智能体技能
 

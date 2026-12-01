@@ -1,0 +1,1230 @@
+{
+  "id": "1080p-21x9",
+  "resolution": "1080P",
+  "resolutionKey": "1080p",
+  "ratio": "21:9",
+  "ratioName": "Ultrawide",
+  "width": 2520,
+  "height": 1080,
+  "size": "2520x1080",
+  "nativeWidth": 2048,
+  "nativeHeight": 864,
+  "upscaled": true,
+  "supported": true,
+  "machine": {
+    "computerName": "DESKTOP-L58LUEF",
+    "platform": "win32 10.0.19045 x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "logicalCpus": 24,
+    "memoryGB": 15.726749420166016,
+    "node": "v26.13.1"
+  },
+  "elapsedMs": 44426,
+  "success": true,
+  "httpStatus": 200,
+  "error": null,
+  "gpu": {
+    "sampleCount": 170,
+    "usedMinMB": 1257,
+    "usedMeanMB": 5477.658823529412,
+    "usedMaxMB": 6782,
+    "utilizationMeanPct": 88.71764705882353,
+    "utilizationMaxPct": 100,
+    "temperatureMaxC": 84.09
+  },
+  "samples": [
+    {
+      "atMs": 59,
+      "usedMB": 1264,
+      "totalMB": 8151,
+      "utilizationPct": 2,
+      "temperatureC": 64.75
+    },
+    {
+      "atMs": 320,
+      "usedMB": 2262,
+      "totalMB": 8151,
+      "utilizationPct": 4,
+      "temperatureC": 64.69
+    },
+    {
+      "atMs": 585,
+      "usedMB": 3094,
+      "totalMB": 8151,
+      "utilizationPct": 26,
+      "temperatureC": 64.41
+    },
+    {
+      "atMs": 849,
+      "usedMB": 3268,
+      "totalMB": 8151,
+      "utilizationPct": 31,
+      "temperatureC": 64.78
+    },
+    {
+      "atMs": 1113,
+      "usedMB": 4152,
+      "totalMB": 8151,
+      "utilizationPct": 82,
+      "temperatureC": 64.62
+    },
+    {
+      "atMs": 1377,
+      "usedMB": 5162,
+      "totalMB": 8151,
+      "utilizationPct": 70,
+      "temperatureC": 64.78
+    },
+    {
+      "atMs": 1642,
+      "usedMB": 5161,
+      "totalMB": 8151,
+      "utilizationPct": 11,
+      "temperatureC": 64.09
+    },
+    {
+      "atMs": 1893,
+      "usedMB": 5157,
+      "totalMB": 8151,
+      "utilizationPct": 9,
+      "temperatureC": 63.62
+    },
+    {
+      "atMs": 2156,
+      "usedMB": 5679,
+      "totalMB": 8151,
+      "utilizationPct": 10,
+      "temperatureC": 63.56
+    },
+    {
+      "atMs": 2419,
+      "usedMB": 5679,
+      "totalMB": 8151,
+      "utilizationPct": 16,
+      "temperatureC": 63.72
+    },
+    {
+      "atMs": 2683,
+      "usedMB": 2407,
+      "totalMB": 8151,
+      "utilizationPct": 13,
+      "temperatureC": 64.22
+    },
+    {
+      "atMs": 2946,
+      "usedMB": 3263,
+      "totalMB": 8151,
+      "utilizationPct": 34,
+      "temperatureC": 64.34
+    },
+    {
+      "atMs": 3211,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 94,
+      "temperatureC": 64.78
+    },
+    {
+      "atMs": 3461,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.12
+    },
+    {
+      "atMs": 3725,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.94
+    },
+    {
+      "atMs": 3989,
+      "usedMB": 6646,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 78.53
+    },
+    {
+      "atMs": 4253,
+      "usedMB": 6646,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 76.12
+    },
+    {
+      "atMs": 4519,
+      "usedMB": 6646,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 79.28
+    },
+    {
+      "atMs": 4782,
+      "usedMB": 6646,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 79.03
+    },
+    {
+      "atMs": 5032,
+      "usedMB": 6646,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.56
+    },
+    {
+      "atMs": 5297,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 78.12
+    },
+    {
+      "atMs": 5561,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.06
+    },
+    {
+      "atMs": 5826,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.38
+    },
+    {
+      "atMs": 6089,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 80.12
+    },
+    {
+      "atMs": 6350,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 79.75
+    },
+    {
+      "atMs": 6615,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 79.69
+    },
+    {
+      "atMs": 6879,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 79.94
+    },
+    {
+      "atMs": 7145,
+      "usedMB": 6641,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.72
+    },
+    {
+      "atMs": 7410,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 77.81
+    },
+    {
+      "atMs": 7675,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.72
+    },
+    {
+      "atMs": 7940,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.72
+    },
+    {
+      "atMs": 8203,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.44
+    },
+    {
+      "atMs": 8467,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.25
+    },
+    {
+      "atMs": 8732,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 82.09
+    },
+    {
+      "atMs": 8996,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.06
+    },
+    {
+      "atMs": 9261,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.09
+    },
+    {
+      "atMs": 9525,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.47
+    },
+    {
+      "atMs": 9790,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.41
+    },
+    {
+      "atMs": 10054,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.69
+    },
+    {
+      "atMs": 10318,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.38
+    },
+    {
+      "atMs": 10580,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 80.34
+    },
+    {
+      "atMs": 10845,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.28
+    },
+    {
+      "atMs": 11109,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.09
+    },
+    {
+      "atMs": 11374,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.59
+    },
+    {
+      "atMs": 11639,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.84
+    },
+    {
+      "atMs": 11901,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.5
+    },
+    {
+      "atMs": 12165,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.12
+    },
+    {
+      "atMs": 12430,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 82.06
+    },
+    {
+      "atMs": 12693,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.78
+    },
+    {
+      "atMs": 12956,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.88
+    },
+    {
+      "atMs": 13221,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.66
+    },
+    {
+      "atMs": 13473,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81
+    },
+    {
+      "atMs": 13725,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.75
+    },
+    {
+      "atMs": 13988,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.34
+    },
+    {
+      "atMs": 14251,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.62
+    },
+    {
+      "atMs": 14502,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.97
+    },
+    {
+      "atMs": 14765,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 90,
+      "temperatureC": 80.72
+    },
+    {
+      "atMs": 15016,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.88
+    },
+    {
+      "atMs": 15279,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.06
+    },
+    {
+      "atMs": 15544,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82
+    },
+    {
+      "atMs": 15807,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.62
+    },
+    {
+      "atMs": 16058,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.5
+    },
+    {
+      "atMs": 16322,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.91
+    },
+    {
+      "atMs": 16587,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.78
+    },
+    {
+      "atMs": 16851,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.03
+    },
+    {
+      "atMs": 17116,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.75
+    },
+    {
+      "atMs": 17378,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.16
+    },
+    {
+      "atMs": 17644,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.47
+    },
+    {
+      "atMs": 17908,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.84
+    },
+    {
+      "atMs": 18172,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.25
+    },
+    {
+      "atMs": 18435,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.34
+    },
+    {
+      "atMs": 18698,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 81.59
+    },
+    {
+      "atMs": 18962,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.25
+    },
+    {
+      "atMs": 19226,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.66
+    },
+    {
+      "atMs": 19490,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.47
+    },
+    {
+      "atMs": 19741,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.44
+    },
+    {
+      "atMs": 20003,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.44
+    },
+    {
+      "atMs": 20254,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 81.78
+    },
+    {
+      "atMs": 20518,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.56
+    },
+    {
+      "atMs": 20780,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.06
+    },
+    {
+      "atMs": 21044,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.19
+    },
+    {
+      "atMs": 21295,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.56
+    },
+    {
+      "atMs": 21557,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.06
+    },
+    {
+      "atMs": 21808,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.91
+    },
+    {
+      "atMs": 22072,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.22
+    },
+    {
+      "atMs": 22334,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 81.59
+    },
+    {
+      "atMs": 22596,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.84
+    },
+    {
+      "atMs": 22861,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.78
+    },
+    {
+      "atMs": 23123,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 80.22
+    },
+    {
+      "atMs": 23388,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.66
+    },
+    {
+      "atMs": 23650,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.53
+    },
+    {
+      "atMs": 23914,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.47
+    },
+    {
+      "atMs": 24178,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 81.31
+    },
+    {
+      "atMs": 24439,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 82.31
+    },
+    {
+      "atMs": 24700,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 81.94
+    },
+    {
+      "atMs": 24966,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 84.09
+    },
+    {
+      "atMs": 25230,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.25
+    },
+    {
+      "atMs": 25496,
+      "usedMB": 6782,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.69
+    },
+    {
+      "atMs": 25760,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 96,
+      "temperatureC": 81.91
+    },
+    {
+      "atMs": 26021,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.97
+    },
+    {
+      "atMs": 26283,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.88
+    },
+    {
+      "atMs": 26548,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.03
+    },
+    {
+      "atMs": 26810,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.5
+    },
+    {
+      "atMs": 27076,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82
+    },
+    {
+      "atMs": 27341,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.47
+    },
+    {
+      "atMs": 27603,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.81
+    },
+    {
+      "atMs": 27868,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.19
+    },
+    {
+      "atMs": 28132,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.75
+    },
+    {
+      "atMs": 28394,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.34
+    },
+    {
+      "atMs": 28656,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.19
+    },
+    {
+      "atMs": 28920,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.94
+    },
+    {
+      "atMs": 29183,
+      "usedMB": 6777,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.59
+    },
+    {
+      "atMs": 29445,
+      "usedMB": 6772,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.66
+    },
+    {
+      "atMs": 29708,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 90,
+      "temperatureC": 82.44
+    },
+    {
+      "atMs": 29972,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 99,
+      "temperatureC": 80.59
+    },
+    {
+      "atMs": 30235,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.84
+    },
+    {
+      "atMs": 30500,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.62
+    },
+    {
+      "atMs": 30765,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.66
+    },
+    {
+      "atMs": 31016,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.12
+    },
+    {
+      "atMs": 31277,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.97
+    },
+    {
+      "atMs": 31528,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.38
+    },
+    {
+      "atMs": 31793,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83.66
+    },
+    {
+      "atMs": 32057,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.88
+    },
+    {
+      "atMs": 32322,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.12
+    },
+    {
+      "atMs": 32587,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 83
+    },
+    {
+      "atMs": 32851,
+      "usedMB": 6773,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 82.88
+    },
+    {
+      "atMs": 33102,
+      "usedMB": 1415,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 81.06
+    },
+    {
+      "atMs": 33364,
+      "usedMB": 1259,
+      "totalMB": 8151,
+      "utilizationPct": 2,
+      "temperatureC": 73.03
+    },
+    {
+      "atMs": 33629,
+      "usedMB": 1259,
+      "totalMB": 8151,
+      "utilizationPct": 1,
+      "temperatureC": 67.69
+    },
+    {
+      "atMs": 33894,
+      "usedMB": 1257,
+      "totalMB": 8151,
+      "utilizationPct": 1,
+      "temperatureC": 66.81
+    },
+    {
+      "atMs": 34157,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 7,
+      "temperatureC": 66.62
+    },
+    {
+      "atMs": 34417,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 80,
+      "temperatureC": 71.09
+    },
+    {
+      "atMs": 34683,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 90,
+      "temperatureC": 75.69
+    },
+    {
+      "atMs": 34933,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 78.09
+    },
+    {
+      "atMs": 35197,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 81,
+      "temperatureC": 74.66
+    },
+    {
+      "atMs": 35461,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.31
+    },
+    {
+      "atMs": 35724,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 77.25
+    },
+    {
+      "atMs": 35987,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 79.41
+    },
+    {
+      "atMs": 36250,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 79,
+      "temperatureC": 75.19
+    },
+    {
+      "atMs": 36511,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 96,
+      "temperatureC": 79.44
+    },
+    {
+      "atMs": 36776,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 78.28
+    },
+    {
+      "atMs": 37027,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 85,
+      "temperatureC": 76.59
+    },
+    {
+      "atMs": 37291,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 79.5
+    },
+    {
+      "atMs": 37554,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 76.22
+    },
+    {
+      "atMs": 37818,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 92,
+      "temperatureC": 78.81
+    },
+    {
+      "atMs": 38068,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 78.19
+    },
+    {
+      "atMs": 38333,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 80,
+      "temperatureC": 75.75
+    },
+    {
+      "atMs": 38596,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 92,
+      "temperatureC": 79.66
+    },
+    {
+      "atMs": 38860,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 78.19
+    },
+    {
+      "atMs": 39125,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 92,
+      "temperatureC": 75.94
+    },
+    {
+      "atMs": 39376,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.28
+    },
+    {
+      "atMs": 39639,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.62
+    },
+    {
+      "atMs": 39903,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 97,
+      "temperatureC": 79.38
+    },
+    {
+      "atMs": 40168,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 77.66
+    },
+    {
+      "atMs": 40419,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 81,
+      "temperatureC": 73.84
+    },
+    {
+      "atMs": 40683,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 91,
+      "temperatureC": 78.47
+    },
+    {
+      "atMs": 40946,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 100,
+      "temperatureC": 79.31
+    },
+    {
+      "atMs": 41212,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 88,
+      "temperatureC": 78.47
+    },
+    {
+      "atMs": 41474,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 79.22
+    },
+    {
+      "atMs": 41739,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 91,
+      "temperatureC": 79.34
+    },
+    {
+      "atMs": 42005,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 78.09
+    },
+    {
+      "atMs": 42268,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 90,
+      "temperatureC": 78.88
+    },
+    {
+      "atMs": 42534,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 91,
+      "temperatureC": 79.28
+    },
+    {
+      "atMs": 42785,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 78.34
+    },
+    {
+      "atMs": 43047,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 78,
+      "temperatureC": 79.47
+    },
+    {
+      "atMs": 43311,
+      "usedMB": 2897,
+      "totalMB": 8151,
+      "utilizationPct": 98,
+      "temperatureC": 79.44
+    },
+    {
+      "atMs": 43576,
+      "usedMB": 1257,
+      "totalMB": 8151,
+      "utilizationPct": 51,
+      "temperatureC": 70.12
+    },
+    {
+      "atMs": 43840,
+      "usedMB": 1257,
+      "totalMB": 8151,
+      "utilizationPct": 1,
+      "temperatureC": 67.16
+    },
+    {
+      "atMs": 44101,
+      "usedMB": 1257,
+      "totalMB": 8151,
+      "utilizationPct": 2,
+      "temperatureC": 65.88
+    },
+    {
+      "atMs": 44366,
+      "usedMB": 1257,
+      "totalMB": 8151,
+      "utilizationPct": 1,
+      "temperatureC": 65.41
+    }
+  ],
+  "outputWidth": 2520,
+  "outputHeight": 1080,
+  "outputBytesApprox": 5286087
+}

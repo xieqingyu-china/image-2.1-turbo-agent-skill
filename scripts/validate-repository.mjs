@@ -1,0 +1,74 @@
+import { access, readFile, readdir } from 'node:fs/promises'
+import path from 'node:path'
+
+const root = path.resolve(import.meta.dirname, '..')
+const requiredFiles = [
+  'README.md',
+  'SKILL.md',
+  'LICENSE',
+  'NOTICE.md',
+  'references/operations.md',
+  'references/official-capabilities.md',
+  'references/benchmarks.md',
+  'scripts/benchmark-qwen-image.mjs',
+  'scripts/generate-benchmark-charts.mjs',
+  'benchmark-results/matrix.json',
+  'benchmark-results/benchmark.csv',
+  'benchmark-results/summary.md',
+  'benchmark-results/environment.json',
+  'benchmark-results/charts/generation-time-heatmap.svg',
+  'benchmark-results/charts/peak-vram-heatmap.svg',
+  'benchmark-results/charts/time-by-resolution.svg',
+  'benchmark-results/charts/vram-timeline.svg',
+]
+
+for (const file of requiredFiles) await access(path.join(root, file))
+
+const matrix = JSON.parse(await readFile(path.join(root, 'benchmark-results/matrix.json'), 'utf8'))
+if (matrix.results.length !== 60) {
+  throw new Error(`Expected 60 benchmark rows, found ${matrix.results.length}.`)
+}
+if (matrix.results.filter((row) => row.success).length !== 57) {
+  throw new Error('Expected 57 successful benchmark rows.')
+}
+if (matrix.results.filter((row) => !row.supported).length !== 3) {
+  throw new Error('Expected 3 unsupported benchmark rows.')
+}
+
+const markdownFiles = []
+async function collect(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    if (entry.name === '.git' || entry.name === 'node_modules') continue
+    const fullPath = path.join(dir, entry.name)
+    if (entry.isDirectory()) await collect(fullPath)
+    else if (entry.name.endsWith('.md')) markdownFiles.push(fullPath)
+  }
+}
+await collect(root)
+
+const brokenLinks = []
+for (const file of markdownFiles) {
+  const text = await readFile(file, 'utf8')
+  const references = []
+  for (const match of text.matchAll(/\[[^\]]*\]\(([^)]+)\)/g)) references.push(match[1])
+  for (const match of text.matchAll(/<img[^>]+src="([^"]+)"/g)) references.push(match[1])
+  for (let reference of references) {
+    if (/^(?:https?:|#|mailto:)/.test(reference)) continue
+    reference = reference.split('#')[0]
+    const target = path.resolve(path.dirname(file), reference)
+    try {
+      await access(target)
+    } catch {
+      brokenLinks.push(`${path.relative(root, file)} -> ${reference}`)
+    }
+  }
+}
+if (brokenLinks.length) {
+  throw new Error(`Broken local links:\n${brokenLinks.join('\n')}`)
+}
+
+console.log(
+  `Validated ${requiredFiles.length} required files, ${matrix.results.length} benchmark rows ` +
+    `and ${markdownFiles.length} Markdown files.`,
+)
+

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="title desc">
+<title id="title">Scaling across resolution tiers</title>
+<desc id="desc">Representative ratios from the same 57 successful measurements</desc>
+<rect width="100%" height="100%" fill="#0e1116"/>
+<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f7fa}.title{font-size:27px;font-weight:800}.subtitle{font-size:14px;fill:#9ba7b4}.axis{font-size:13px;fill:#9ba7b4}.legend{font-size:14px}.line{fill:none;stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round}</style>
+<text x="85" y="40" class="title">Scaling across resolution tiers</text>
+<text x="85" y="68" class="subtitle">Representative ratios from the same 57 successful measurements</text>
+<line x1="85" y1="540" x2="1040" y2="540" stroke="#2b333d"/>
+<text x="72" y="545" text-anchor="end" class="axis">0 s</text>
+<line x1="85" y1="435" x2="1040" y2="435" stroke="#2b333d"/>
+<text x="72" y="440" text-anchor="end" class="axis">20 s</text>
+<line x1="85" y1="330" x2="1040" y2="330" stroke="#2b333d"/>
+<text x="72" y="335" text-anchor="end" class="axis">40 s</text>
+<line x1="85" y1="225" x2="1040" y2="225" stroke="#2b333d"/>
+<text x="72" y="230" text-anchor="end" class="axis">60 s</text>
+<line x1="85" y1="120" x2="1040" y2="120" stroke="#2b333d"/>
+<text x="72" y="125" text-anchor="end" class="axis">80 s</text>
+<line x1="85" y1="120" x2="85" y2="540" stroke="#202730"/>
+<text x="85" y="569" text-anchor="middle" class="axis">768</text>
+<line x1="323.75" y1="120" x2="323.75" y2="540" stroke="#202730"/>
+<text x="323.75" y="569" text-anchor="middle" class="axis">720P</text>
+<line x1="562.5" y1="120" x2="562.5" y2="540" stroke="#202730"/>
+<text x="562.5" y="569" text-anchor="middle" class="axis">1080P</text>
+<line x1="801.25" y1="120" x2="801.25" y2="540" stroke="#202730"/>
+<text x="801.25" y="569" text-anchor="middle" class="axis">2K</text>
+<line x1="1040" y1="120" x2="1040" y2="540" stroke="#202730"/>
+<text x="1040" y="569" text-anchor="middle" class="axis">4K</text>
+<polyline class="line" stroke="#54d1c9" points="85,458.98199999999997 323.75,461.5125 562.5,388.1385 801.25,266.9265 1040,192.93825000000004"/>
+<circle cx="85" cy="458.98199999999997" r="4.5" fill="#54d1c9"/>
+<circle cx="323.75" cy="461.5125" r="4.5" fill="#54d1c9"/>
+<circle cx="562.5" cy="388.1385" r="4.5" fill="#54d1c9"/>
+<circle cx="801.25" cy="266.9265" r="4.5" fill="#54d1c9"/>
+<circle cx="1040" cy="192.93825000000004" r="4.5" fill="#54d1c9"/>
+<line x1="1064" y1="150" x2="1098" y2="150" stroke="#54d1c9" stroke-width="4" stroke-linecap="round"/>
+<text x="1110" y="155" class="legend">1:1</text>
+<polyline class="line" stroke="#f2a65a" points="85,422.3895 323.75,446.823 562.5,340.02225 801.25,183.29399999999998 1040,193.16400000000004"/>
+<circle cx="85" cy="422.3895" r="4.5" fill="#f2a65a"/>
+<circle cx="323.75" cy="446.823" r="4.5" fill="#f2a65a"/>
+<circle cx="562.5" cy="340.02225" r="4.5" fill="#f2a65a"/>
+<circle cx="801.25" cy="183.29399999999998" r="4.5" fill="#f2a65a"/>
+<circle cx="1040" cy="193.16400000000004" r="4.5" fill="#f2a65a"/>
+<line x1="1064" y1="177" x2="1098" y2="177" stroke="#f2a65a" stroke-width="4" stroke-linecap="round"/>
+<text x="1110" y="182" class="legend">4:3</text>
+<polyline class="line" stroke="#8c86e8" points="85,390.711 323.75,414.22575 562.5,258.22725 801.25,219.48224999999996 1040,215.25075000000004"/>
+<circle cx="85" cy="390.711" r="4.5" fill="#8c86e8"/>
+<circle cx="323.75" cy="414.22575" r="4.5" fill="#8c86e8"/>
+<circle cx="562.5" cy="258.22725" r="4.5" fill="#8c86e8"/>
+<circle cx="801.25" cy="219.48224999999996" r="4.5" fill="#8c86e8"/>
+<circle cx="1040" cy="215.25075000000004" r="4.5" fill="#8c86e8"/>
+<line x1="1064" y1="204" x2="1098" y2="204" stroke="#8c86e8" stroke-width="4" stroke-linecap="round"/>
+<text x="1110" y="209" class="legend">16:9</text>
+<polyline class="line" stroke="#e85d75" points="85,393.60375 323.75,412.3935 562.5,252.49949999999995 801.25,217.25625000000002 1040,226.85325"/>
+<circle cx="85" cy="393.60375" r="4.5" fill="#e85d75"/>
+<circle cx="323.75" cy="412.3935" r="4.5" fill="#e85d75"/>
+<circle cx="562.5" cy="252.49949999999995" r="4.5" fill="#e85d75"/>
+<circle cx="801.25" cy="217.25625000000002" r="4.5" fill="#e85d75"/>
+<circle cx="1040" cy="226.85325" r="4.5" fill="#e85d75"/>
+<line x1="1064" y1="231" x2="1098" y2="231" stroke="#e85d75" stroke-width="4" stroke-linecap="round"/>
+<text x="1110" y="236" class="legend">9:16</text>
+<polyline class="line" stroke="#8fd694" points="85,445.84125 323.75,455.12850000000003 562.5,352.2075 801.25,206.88225 1040,201.18600000000004"/>
+<circle cx="85" cy="445.84125" r="4.5" fill="#8fd694"/>
+<circle cx="323.75" cy="455.12850000000003" r="4.5" fill="#8fd694"/>
+<circle cx="562.5" cy="352.2075" r="4.5" fill="#8fd694"/>
+<circle cx="801.25" cy="206.88225" r="4.5" fill="#8fd694"/>
+<circle cx="1040" cy="201.18600000000004" r="4.5" fill="#8fd694"/>
+<line x1="1064" y1="258" x2="1098" y2="258" stroke="#8fd694" stroke-width="4" stroke-linecap="round"/>
+<text x="1110" y="263" class="legend">5:4</text>
+<text x="85" y="600" class="subtitle">End-to-end request time. Higher tiers above native safe resolution include a final resize.</text>
+</svg>

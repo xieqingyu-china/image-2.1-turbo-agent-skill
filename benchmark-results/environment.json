@@ -1,0 +1,29 @@
+{
+  "testedAt": "2026-12-02T00:58:00+08:00",
+  "computer": "MECHREVO JIGUANG Series / DESKTOP-L58LUEF",
+  "operatingSystem": "Windows 10 Pro 22H2, build 19045, x64",
+  "cpu": "13th Gen Intel Core i7-13700HX",
+  "cpuCores": 16,
+  "cpuThreads": 24,
+  "memoryGB": 15.7,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "memoryTotalMB": 8151,
+    "driverVersion": "621.24"
+  },
+  "node": "v26.13.1",
+  "model": "Qwen-Image 2.1 Turbo Q4_K_M",
+  "sampling": {
+    "steps": 8,
+    "cfg": 1,
+    "sampler": "euler",
+    "sigmas": "qwen-image-2.1-turbo"
+  },
+  "memory": {
+    "cpuOffload": true,
+    "maxVramGB": 6.5,
+    "vaeTiling": true,
+    "vaeTileSize": "512x512"
+  },
+  "samplingIntervalMs": 250
+}

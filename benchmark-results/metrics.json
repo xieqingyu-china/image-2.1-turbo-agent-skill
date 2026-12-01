@@ -1,0 +1,47 @@
+{
+  "768": {
+    "tests": 12,
+    "timeMinSeconds": 15.432,
+    "timeMeanSeconds": 24.72741666666667,
+    "timeMaxSeconds": 35.93,
+    "vramMinPeakMB": 5947,
+    "vramMeanPeakMB": 6396.166666666667,
+    "vramMaxPeakMB": 7068
+  },
+  "720P": {
+    "tests": 12,
+    "timeMinSeconds": 14.95,
+    "timeMeanSeconds": 21.096416666666666,
+    "timeMaxSeconds": 30.54,
+    "vramMinPeakMB": 5788,
+    "vramMeanPeakMB": 6109,
+    "vramMaxPeakMB": 6867
+  },
+  "1080P": {
+    "tests": 12,
+    "timeMinSeconds": 28.926,
+    "timeMeanSeconds": 44.99,
+    "timeMaxSeconds": 57.011,
+    "vramMinPeakMB": 6516,
+    "vramMeanPeakMB": 6785.916666666667,
+    "vramMaxPeakMB": 7037
+  },
+  "2K": {
+    "tests": 12,
+    "timeMinSeconds": 43.862,
+    "timeMeanSeconds": 60.439000000000014,
+    "timeMaxSeconds": 67.944,
+    "vramMinPeakMB": 6785,
+    "vramMeanPeakMB": 6977.5,
+    "vramMaxPeakMB": 7072
+  },
+  "4K": {
+    "tests": 9,
+    "timeMinSeconds": 59.647,
+    "timeMeanSeconds": 64.62422222222222,
+    "timeMaxSeconds": 67.136,
+    "vramMinPeakMB": 6965,
+    "vramMeanPeakMB": 7048.222222222223,
+    "vramMaxPeakMB": 7090
+  }
+}

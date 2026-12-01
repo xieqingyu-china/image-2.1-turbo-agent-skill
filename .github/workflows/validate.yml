@@ -1,0 +1,24 @@
+name: 仓库校验
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  repository:
+    name: 检查技能、数据和图表
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 配置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 检查基准脚本语法
+        run: node --check scripts/benchmark-qwen-image.mjs
+      - name: 检查图表脚本语法
+        run: node --check scripts/generate-benchmark-charts.mjs
+      - name: 校验仓库内容和链接
+        run: node scripts/validate-repository.mjs
+

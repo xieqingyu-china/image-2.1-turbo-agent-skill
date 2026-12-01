@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/xieqingyu-program-studio.svg" width="540" alt="谢清宇工作室标志">
+  <img src="./assets/xieqingyu-program-studio-latest.svg" width="180" alt="谢清宇工作室最新版标志">
 </p>
 
 <p align="center">

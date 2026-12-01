@@ -7,7 +7,7 @@ const requiredFiles = [
   'SKILL.md',
   'LICENSE',
   'NOTICE.md',
-  'assets/xieqingyu-program-studio.svg',
+  'assets/xieqingyu-program-studio-latest.svg',
   'assets/qwen-image-logo.png',
   'assets/official-example-04.png',
   'assets/official-example-15.png',

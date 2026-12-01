@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="title desc">
-<title id="title">Scaling across resolution tiers</title>
-<desc id="desc">Representative ratios from the same 57 successful measurements</desc>
+<title id="title">不同分辨率档位的耗时增长</title>
+<desc id="desc">从 57 组成功实测中选取的代表性画面比例</desc>
 <rect width="100%" height="100%" fill="#0e1116"/>
 <style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f7fa}.title{font-size:27px;font-weight:800}.subtitle{font-size:14px;fill:#9ba7b4}.axis{font-size:13px;fill:#9ba7b4}.legend{font-size:14px}.line{fill:none;stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round}</style>
-<text x="85" y="40" class="title">Scaling across resolution tiers</text>
-<text x="85" y="68" class="subtitle">Representative ratios from the same 57 successful measurements</text>
+<text x="85" y="40" class="title">不同分辨率档位的耗时增长</text>
+<text x="85" y="68" class="subtitle">从 57 组成功实测中选取的代表性画面比例</text>
 <line x1="85" y1="540" x2="1040" y2="540" stroke="#2b333d"/>
-<text x="72" y="545" text-anchor="end" class="axis">0 s</text>
+<text x="72" y="545" text-anchor="end" class="axis">0 秒</text>
 <line x1="85" y1="435" x2="1040" y2="435" stroke="#2b333d"/>
-<text x="72" y="440" text-anchor="end" class="axis">20 s</text>
+<text x="72" y="440" text-anchor="end" class="axis">20 秒</text>
 <line x1="85" y1="330" x2="1040" y2="330" stroke="#2b333d"/>
-<text x="72" y="335" text-anchor="end" class="axis">40 s</text>
+<text x="72" y="335" text-anchor="end" class="axis">40 秒</text>
 <line x1="85" y1="225" x2="1040" y2="225" stroke="#2b333d"/>
-<text x="72" y="230" text-anchor="end" class="axis">60 s</text>
+<text x="72" y="230" text-anchor="end" class="axis">60 秒</text>
 <line x1="85" y1="120" x2="1040" y2="120" stroke="#2b333d"/>
-<text x="72" y="125" text-anchor="end" class="axis">80 s</text>
+<text x="72" y="125" text-anchor="end" class="axis">80 秒</text>
 <line x1="85" y1="120" x2="85" y2="540" stroke="#202730"/>
 <text x="85" y="569" text-anchor="middle" class="axis">768</text>
 <line x1="323.75" y1="120" x2="323.75" y2="540" stroke="#202730"/>
@@ -65,5 +65,5 @@
 <circle cx="1040" cy="201.18600000000004" r="4.5" fill="#8fd694"/>
 <line x1="1064" y1="258" x2="1098" y2="258" stroke="#8fd694" stroke-width="4" stroke-linecap="round"/>
 <text x="1110" y="263" class="legend">5:4</text>
-<text x="85" y="600" class="subtitle">End-to-end request time. Higher tiers above native safe resolution include a final resize.</text>
+<text x="85" y="600" class="subtitle">端到端请求耗时。超过原生安全像素的档位包含最终缩放。</text>
 </svg>

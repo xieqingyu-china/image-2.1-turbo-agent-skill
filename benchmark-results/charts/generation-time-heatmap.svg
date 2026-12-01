@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1442" height="640" viewBox="0 0 1442 640" role="img" aria-labelledby="title desc">
-<title id="title">Generation time by resolution and aspect ratio</title>
-<desc id="desc">End-to-end workbench time, including native generation and any final resize</desc>
+<title id="title">不同分辨率与画面比例的生成耗时</title>
+<desc id="desc">端到端工作台耗时，包含原生生成和必要的最终缩放</desc>
 <rect width="100%" height="100%" fill="#0e1116"/>
 <style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f7fa}.label{font-weight:650}.tick{font-size:13px}.value{font-size:17px;font-weight:750}.value-dark{fill:#10252d}.value-light{fill:#ffffff}.na{font-size:12px;font-weight:650}.muted{fill:#9ba7b4}.title{font-size:28px;font-weight:800}.subtitle{font-size:14px}</style>
-<text x="150" y="42" class="title">Generation time by resolution and aspect ratio</text>
-<text x="150" y="69" class="subtitle muted">End-to-end workbench time, including native generation and any final resize</text>
+<text x="150" y="42" class="title">不同分辨率与画面比例的生成耗时</text>
+<text x="150" y="69" class="subtitle muted">端到端工作台耗时，包含原生生成和必要的最终缩放</text>
 <text x="202" y="134" text-anchor="middle" class="label tick">1:1</text>
 <text x="306" y="134" text-anchor="middle" class="label tick">4:3</text>
 <text x="410" y="134" text-anchor="middle" class="label tick">3:4</text>
@@ -133,19 +133,19 @@
 <rect x="777" y="469" width="98" height="72" rx="10" fill="rgb(220,122,91)"/>
 <text x="826" y="511" text-anchor="middle" class="value value-light">59.6</text>
 <rect x="881" y="469" width="98" height="72" rx="10" fill="#252b33"/>
-<text x="930" y="502" text-anchor="middle" class="na muted">N/A</text>
-<text x="930" y="519" text-anchor="middle" class="na muted">limit</text>
+<text x="930" y="502" text-anchor="middle" class="na muted">无数据</text>
+<text x="930" y="519" text-anchor="middle" class="na muted">超出限制</text>
 <rect x="985" y="469" width="98" height="72" rx="10" fill="#252b33"/>
-<text x="1034" y="502" text-anchor="middle" class="na muted">N/A</text>
-<text x="1034" y="519" text-anchor="middle" class="na muted">limit</text>
+<text x="1034" y="502" text-anchor="middle" class="na muted">无数据</text>
+<text x="1034" y="519" text-anchor="middle" class="na muted">超出限制</text>
 <rect x="1089" y="469" width="98" height="72" rx="10" fill="#252b33"/>
-<text x="1138" y="502" text-anchor="middle" class="na muted">N/A</text>
-<text x="1138" y="519" text-anchor="middle" class="na muted">limit</text>
+<text x="1138" y="502" text-anchor="middle" class="na muted">无数据</text>
+<text x="1138" y="519" text-anchor="middle" class="na muted">超出限制</text>
 <rect x="1193" y="469" width="98" height="72" rx="10" fill="rgb(205,86,78)"/>
 <text x="1242" y="511" text-anchor="middle" class="value value-light">64.5</text>
 <rect x="1297" y="469" width="98" height="72" rx="10" fill="rgb(207,91,80)"/>
 <text x="1346" y="511" text-anchor="middle" class="value value-light">63.8</text>
-<text x="150" y="567" class="tick muted">Seconds</text>
+<text x="150" y="567" class="tick muted">耗时（秒）</text>
 <rect x="150" y="579" width="4.5" height="11" fill="rgb(229,247,245)"/>
 <rect x="154" y="579" width="4.5" height="11" fill="rgb(227,246,244)"/>
 <rect x="158" y="579" width="4.5" height="11" fill="rgb(226,246,244)"/>
@@ -328,5 +328,5 @@
 <rect x="866" y="579" width="4.5" height="11" fill="rgb(194,61,69)"/>
 <text x="150" y="604" class="tick muted">14.9</text>
 <text x="870" y="604" text-anchor="end" class="tick muted">67.9</text>
-<text x="44" y="627" class="tick muted">Source: same prompt, Qwen-Image 2.1 Turbo Q4_K_M, 8 steps, 250 ms GPU sampling.</text>
+<text x="44" y="627" class="tick muted">数据来源：固定提示词、千问图像 2.1 Turbo Q4_K_M、8 步生成，每 250 毫秒采样一次显卡。</text>
 </svg>

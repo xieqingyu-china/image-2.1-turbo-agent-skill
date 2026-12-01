@@ -7,6 +7,12 @@ const requiredFiles = [
   'SKILL.md',
   'LICENSE',
   'NOTICE.md',
+  'assets/xieqingyu-program-studio.svg',
+  'assets/qwen-image-logo.png',
+  'assets/official-example-01.png',
+  'assets/official-example-15.png',
+  'assets/official-example-18.png',
+  'assets/official-example-43.png',
   'references/operations.md',
   'references/official-capabilities.md',
   'references/benchmarks.md',
@@ -22,19 +28,21 @@ const requiredFiles = [
   'benchmark-results/charts/vram-timeline.svg',
 ]
 
+// 检查必需文件，避免发布缺少技能说明、数据或图表的半成品。
 for (const file of requiredFiles) await access(path.join(root, file))
 
 const matrix = JSON.parse(await readFile(path.join(root, 'benchmark-results/matrix.json'), 'utf8'))
 if (matrix.results.length !== 60) {
-  throw new Error(`Expected 60 benchmark rows, found ${matrix.results.length}.`)
+  throw new Error(`应有 60 行实测数据，实际找到 ${matrix.results.length} 行。`)
 }
 if (matrix.results.filter((row) => row.success).length !== 57) {
-  throw new Error('Expected 57 successful benchmark rows.')
+  throw new Error('应有 57 行成功实测数据。')
 }
 if (matrix.results.filter((row) => !row.supported).length !== 3) {
-  throw new Error('Expected 3 unsupported benchmark rows.')
+  throw new Error('应有 3 行不支持组合。')
 }
 
+// 递归收集文档，并确认相对链接和本地图片都能打开。
 const markdownFiles = []
 async function collect(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -64,11 +72,11 @@ for (const file of markdownFiles) {
   }
 }
 if (brokenLinks.length) {
-  throw new Error(`Broken local links:\n${brokenLinks.join('\n')}`)
+  throw new Error(`发现失效的本地链接：\n${brokenLinks.join('\n')}`)
 }
 
 console.log(
-  `Validated ${requiredFiles.length} required files, ${matrix.results.length} benchmark rows ` +
-    `and ${markdownFiles.length} Markdown files.`,
+  `校验通过：${requiredFiles.length} 个必需文件、${matrix.results.length} 行实测数据、` +
+    `${markdownFiles.length} 个 Markdown 文档。`,
 )
 

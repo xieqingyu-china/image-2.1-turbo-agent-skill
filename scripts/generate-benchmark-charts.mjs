@@ -10,6 +10,7 @@ const resolutions = ['768', '720P', '1080P', '2K', '4K']
 const ratios = ['1:1', '4:3', '3:4', '3:2', '2:3', '16:9', '9:16', '21:9', '2:1', '1:2', '5:4', '4:5']
 const successful = matrix.results.filter((row) => row.success)
 
+// 把任意文本安全写入 SVG，避免提示词或标签破坏图表结构。
 function escapeXml(value) {
   return String(value)
     .replaceAll('&', '&amp;')
@@ -94,8 +95,8 @@ function heatmapSvg({ title, subtitle, valueLabel, getValue, min, max, stops, fo
         parts.push(`<text x="${x + cellWidth / 2}" y="${y + cellHeight / 2 + 6}" text-anchor="middle" class="value ${valueClass}">${escapeXml(format(value, row))}</text>`)
       } else {
         parts.push(
-          `<text x="${x + cellWidth / 2}" y="${y + cellHeight / 2 - 3}" text-anchor="middle" class="na muted">N/A</text>`,
-          `<text x="${x + cellWidth / 2}" y="${y + cellHeight / 2 + 14}" text-anchor="middle" class="na muted">limit</text>`,
+          `<text x="${x + cellWidth / 2}" y="${y + cellHeight / 2 - 3}" text-anchor="middle" class="na muted">无数据</text>`,
+          `<text x="${x + cellWidth / 2}" y="${y + cellHeight / 2 + 14}" text-anchor="middle" class="na muted">超出限制</text>`,
         )
       }
     })
@@ -110,7 +111,7 @@ function heatmapSvg({ title, subtitle, valueLabel, getValue, min, max, stops, fo
   parts.push(
     `<text x="${legendX}" y="${legendY + 25}" class="tick muted">${escapeXml(format(min))}</text>`,
     `<text x="${legendX + 720}" y="${legendY + 25}" text-anchor="end" class="tick muted">${escapeXml(format(max))}</text>`,
-    '<text x="44" y="' + (height - 13) + '" class="tick muted">Source: same prompt, Qwen-Image 2.1 Turbo Q4_K_M, 8 steps, 250 ms GPU sampling.</text>',
+    '<text x="44" y="' + (height - 13) + '" class="tick muted">数据来源：固定提示词、千问图像 2.1 Turbo Q4_K_M、8 步生成，每 250 毫秒采样一次显卡。</text>',
     '</svg>',
   )
   return parts.join('\n')
@@ -121,9 +122,9 @@ const vramValues = successful.map((row) => row.gpu.usedMaxMB)
 await writeFile(
   path.join(chartRoot, 'generation-time-heatmap.svg'),
   heatmapSvg({
-    title: 'Generation time by resolution and aspect ratio',
-    subtitle: 'End-to-end workbench time, including native generation and any final resize',
-    valueLabel: 'Seconds',
+    title: '不同分辨率与画面比例的生成耗时',
+    subtitle: '端到端工作台耗时，包含原生生成和必要的最终缩放',
+    valueLabel: '耗时（秒）',
     getValue: (row) => row.elapsedMs,
     min: Math.min(...timeValues),
     max: Math.max(...timeValues),
@@ -134,9 +135,9 @@ await writeFile(
 await writeFile(
   path.join(chartRoot, 'peak-vram-heatmap.svg'),
   heatmapSvg({
-    title: 'Peak VRAM by resolution and aspect ratio',
-    subtitle: 'RTX 5060 Laptop GPU, 8151 MB total, sampled every 250 ms',
-    valueLabel: 'Megabytes',
+    title: '不同分辨率与画面比例的显存峰值',
+    subtitle: 'RTX 5060 笔记本显卡，总显存 8151 MB，每 250 毫秒采样',
+    valueLabel: '显存（MB）',
     getValue: (row) => row.gpu.usedMaxMB,
     min: Math.min(...vramValues),
     max: Math.max(...vramValues),
@@ -204,7 +205,7 @@ function lineChartSvg({
     )
   })
   parts.push(
-    `<text x="${margin.left}" y="${height - 20}" class="subtitle">End-to-end request time. Higher tiers above native safe resolution include a final resize.</text>`,
+    `<text x="${margin.left}" y="${height - 20}" class="subtitle">端到端请求耗时。超过原生安全像素的档位包含最终缩放。</text>`,
     '</svg>',
   )
   return parts.join('\n')
@@ -223,14 +224,14 @@ const timeSeries = selectedRatios.map((ratio) => ({
 await writeFile(
   path.join(chartRoot, 'time-by-resolution.svg'),
   lineChartSvg({
-    title: 'Scaling across resolution tiers',
-    subtitle: 'Representative ratios from the same 57 successful measurements',
+    title: '不同分辨率档位的耗时增长',
+    subtitle: '从 57 组成功实测中选取的代表性画面比例',
     series: timeSeries,
     xLabels: resolutions,
     yMin: 0,
     yMax: 80,
     yStep: 20,
-    yUnit: ' s',
+    yUnit: ' 秒',
   }),
 )
 
@@ -269,12 +270,12 @@ function vramTimelineSvg(series) {
   const y = (value) => margin.top + plotHeight - (value / 8000) * plotHeight
   const parts = [
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">`,
-    '<title id="title">Real-time VRAM during representative generations</title>',
-    '<desc id="desc">VRAM usage sampled every 250 milliseconds over wall-clock request time.</desc>',
+    '<title id="title">代表性生成任务的实时显存曲线</title>',
+    '<desc id="desc">按真实请求时间每 250 毫秒采样一次显存占用。</desc>',
     '<rect width="100%" height="100%" fill="#0e1116"/>',
     '<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f7fa}.title{font-size:27px;font-weight:800}.subtitle{font-size:14px;fill:#9ba7b4}.axis{font-size:13px;fill:#9ba7b4}.legend{font-size:14px}.line{fill:none;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round}</style>',
-    `<text x="${margin.left}" y="40" class="title">Real-time VRAM during representative generations</text>`,
-    `<text x="${margin.left}" y="68" class="subtitle">Every 250 ms over real wall-clock request time; curves end when each request finishes</text>`,
+    `<text x="${margin.left}" y="40" class="title">代表性生成任务的实时显存曲线</text>`,
+    `<text x="${margin.left}" y="68" class="subtitle">每 250 毫秒采样一次真实耗时；每个请求结束时曲线停止</text>`,
   ]
   for (let value = 0; value <= 8000; value += 2000) {
     parts.push(
@@ -285,7 +286,7 @@ function vramTimelineSvg(series) {
   for (let seconds = 0; seconds <= xMax; seconds += 10) {
     parts.push(
       `<line x1="${x(seconds)}" y1="${margin.top}" x2="${x(seconds)}" y2="${margin.top + plotHeight}" stroke="#202730"/>`,
-      `<text x="${x(seconds)}" y="${margin.top + plotHeight + 29}" text-anchor="middle" class="axis">${seconds}s</text>`,
+      `<text x="${x(seconds)}" y="${margin.top + plotHeight + 29}" text-anchor="middle" class="axis">${seconds} 秒</text>`,
     )
   }
   series.forEach((item, index) => {
@@ -300,7 +301,7 @@ function vramTimelineSvg(series) {
     )
   })
   parts.push(
-    `<text x="${margin.left}" y="${height - 20}" class="subtitle">Dips are expected with CPU offload and VAE/weight residency switches.</text>`,
+    `<text x="${margin.left}" y="${height - 20}" class="subtitle">CPU 卸载以及 VAE、权重换入换出会让显存曲线出现回落。</text>`,
     '</svg>',
   )
   return parts.join('\n')
@@ -324,4 +325,4 @@ for (const resolution of resolutions) {
   }
 }
 await writeFile(path.join(resultRoot, 'metrics.json'), JSON.stringify(metrics, null, 2))
-console.log(`Generated charts and metrics in ${resultRoot}`)
+console.log(`已生成图表和指标数据：${resultRoot}`)

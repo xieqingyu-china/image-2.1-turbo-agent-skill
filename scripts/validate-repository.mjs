@@ -9,7 +9,7 @@ const requiredFiles = [
   'NOTICE.md',
   'assets/xieqingyu-program-studio.svg',
   'assets/qwen-image-logo.png',
-  'assets/official-example-01.png',
+  'assets/official-example-04.png',
   'assets/official-example-15.png',
   'assets/official-example-18.png',
   'assets/official-example-43.png',

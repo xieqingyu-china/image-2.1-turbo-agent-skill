@@ -30,7 +30,7 @@
 下面四张图片来自千问官方仓库，分别用于说明原生透明画布、多参考图编辑、圈选局部编辑和文字渲染能力。图片只用于展示官方模型能力，不代表当前 8 GB 本地工作台已经开放全部功能。
 
 <p align="center">
-  <img src="./assets/official-example-01.png" width="92%" alt="千问图像原生透明画布示例">
+  <img src="./assets/official-example-04.png" width="92%" alt="千问图像原生透明画布示例">
   <br>
   <sub>原生透明画布与主体提取</sub>
 </p>

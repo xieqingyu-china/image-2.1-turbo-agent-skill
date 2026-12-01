@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/qwen-image-2-1-xieqingyu-studio-collaboration.png" width="100%" alt="谢清宇工作室与千问图像 2.1 合作横幅">
+  <img src="./assets/qwen-image-2-1-xieqingyu-studio-collaboration-ai.png" width="100%" alt="谢清宇工作室与千问图像 2.1 合作横幅">
 </p>
 
 <p align="center">
@@ -211,6 +211,7 @@ node scripts/generate-benchmark-charts.mjs
 │   └── operations.md       接口、生命周期和排错
 ├── scripts/
 │   ├── benchmark-qwen-image.mjs
+│   ├── generate-collaboration-banner.mjs
 │   └── generate-benchmark-charts.mjs
 └── benchmark-results/
     ├── benchmark.csv
